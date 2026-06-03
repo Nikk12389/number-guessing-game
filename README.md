@@ -1,2 +1,1 @@
-# number-guessing-game
-My first  project
+Guess the secret number with difficulty levels - Easy, Medium, Hard in C++
